@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 5 | Luxury Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --gold: #d4af37; --bg: #0a0a0a; --card: #151515; --text: #e0e0e0; }
+        body { background: var(--bg); color: var(--text); font-family: 'Lato', sans-serif; margin: 0; line-height: 1.8; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--gold); font-weight: normal; letter-spacing: 1px; }
+        nav { border-bottom: 1px solid rgba(212, 175, 55, 0.3); padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; background: rgba(10,10,10,0.95); position: sticky; top: 0; z-index: 1000; backdrop-filter: blur(10px); }
+        nav h1 { margin: 0; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px; }
+        nav a { color: var(--text); text-decoration: none; border: 1px solid var(--gold); padding: 10px 25px; transition: all 0.4s ease; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 2px; border-radius: 3px; }
+        nav a:hover { background: var(--gold); color: #000; box-shadow: 0 0 15px rgba(212, 175, 55, 0.6); transform: translateY(-2px); }
+        
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .container { max-width: 1000px; margin: 60px auto; padding: 0 20px; animation: fadeIn 1s ease-out; }
+        
+        .luxury-box { background: var(--card); border: 1px solid rgba(212, 175, 55, 0.2); padding: 50px; margin-bottom: 50px; box-shadow: 0 15px 40px rgba(0,0,0,0.6); border-radius: 5px; position: relative; transition: 0.3s; }
+        .luxury-box:hover { border-color: rgba(212, 175, 55, 0.5); box-shadow: 0 20px 50px rgba(0,0,0,0.8); }
+        .luxury-box h2 { border-bottom: 1px solid rgba(212, 175, 55, 0.3); padding-bottom: 15px; margin-top: 0; text-transform: uppercase; font-size: 1.3rem; display: flex; align-items: center; gap: 10px; }
+        
+        .content-group { margin-bottom: 35px; }
+        .content-group h3 { color: #fff; font-family: 'Lato', sans-serif; font-size: 1.1rem; margin-bottom: 15px; display: flex; align-items: center; gap: 8px; }
+        
+        ul.detail-list { padding-left: 0; list-style: none; }
+        ul.detail-list li { margin-bottom: 40px; padding-left: 35px; position: relative; transition: all 0.3s ease; text-align: justify; }
+        ul.detail-list li::before { content: '\f058'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: 0; color: var(--gold); font-size: 1.2rem; top: 4px; }
+        
+        /* Hiệu ứng khung ảnh */
+        .img-preview { max-width: 100%; height: auto; border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 5px; display: block; margin-top: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.5); transition: all 0.4s ease; filter: brightness(0.9); }
+        .img-preview:hover { transform: scale(1.02); filter: brightness(1.1); box-shadow: 0 15px 30px rgba(212, 175, 55, 0.3); border-color: var(--gold); }
+        
+        /* Cấu trúc Grid cho phần Text */
+        .grid-2col { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 20px; }
+        .text-card { background: rgba(255, 255, 255, 0.03); padding: 25px; border-left: 3px solid var(--gold); border-radius: 0 8px 8px 0; transition: 0.3s; }
+        .text-card:hover { transform: translateX(5px); background: rgba(212, 175, 55, 0.05); }
+        .text-card h4 { margin-top: 0; color: var(--gold); font-family: 'Playfair Display', serif; font-size: 1.1rem; }
+        
+        .pdf-container { width: 100%; height: 800px; border: 1px solid var(--gold); border-radius: 5px; background: #222; box-shadow: inset 0 0 20px rgba(0,0,0,0.8); }
+        .btn-wrapper { text-align: center; margin-bottom: 60px; }
+        .btn-gold { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: var(--gold); border: 1px solid var(--gold); padding: 15px 40px; text-decoration: none; font-family: 'Playfair Display', serif; font-size: 1.2rem; transition: all 0.4s ease; letter-spacing: 2px; text-transform: uppercase; border-radius: 3px; }
+        .btn-gold:hover { background: var(--gold); color: #000; box-shadow: 0 0 25px rgba(212, 175, 55, 0.6); transform: translateY(-3px); }
+        
+        /* CSS ẩn các tag Cite để không làm xấu web */
+        .hide-cite { display: none; }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1><i class="fas fa-magic" style="margin-right: 10px;"></i> Bài 5: Sáng tạo nội dung</h1>
+        <a href="index.html"><i class="fas fa-arrow-left"></i> Trở về Trang chủ</a>
+    </nav>
+    <div class="container">
+        <!-- PHẦN I & II: MỤC TIÊU VÀ QUÁ TRÌNH (CÓ ẢNH) -->
+        <section class="luxury-box">
+            <h2><i class="fas fa-gem"></i> I. Thiết lập & Thực hành AI</h2>
+            <div class="content-group">
+                <h3><i class="fas fa-bullseye"></i> 1. Mục tiêu bài tập</h3>
+                <p>Tạo ra một bài viết blog cung cấp giải pháp công nghệ dễ hiểu cho người dùng không chuyên, kèm theo Infographic tóm tắt các bước thực hiện.<span class="hide-cite">[cite: 26]</span> Sản phẩm hướng tới việc giải quyết "nỗi đau" (pain-point) phổ biến: dọn dẹp dung lượng hệ thống iPhone.<span class="hide-cite">[cite: 26]</span></p>
+            </div>
+            <div class="content-group">
+                <h3><i class="fas fa-tasks"></i> 2. Quá trình triển khai 3 công cụ</h3>
+                <ul class="detail-list">
+                    <li>
+                        <strong>Giai đoạn 1: Lên ý tưởng & Viết nháp với ChatGPT.</strong><br> 
+                        Đóng vai chuyên gia công nghệ, sử dụng ChatGPT để lập dàn ý chi tiết và viết nội dung văn bản cốt lõi.<span class="hide-cite">[cite: 26]</span> Sau đó tiến hành biên tập lại để đánh trúng tâm lý người đọc.
+                        <img src="assets/img_bai5_1.jpg" alt="Prompt ChatGPT" class="img-preview">
+                    </li>
+                    <li>
+                        <strong>Giai đoạn 2: Tạo hình ảnh minh họa bằng Google Gemini.</strong><br> 
+                        Dùng Google Gemini để tạo hình ảnh minh họa 3D phong cách công nghệ làm banner chính cho bài viết.<span class="hide-cite">[cite: 26]</span>
+                        <img src="assets/img_bai5_2.jpg" alt="Prompt Gemini" class="img-preview">
+                    </li>
+                    <li>
+                        <strong>Giai đoạn 3: Thiết kế Infographic bằng Canva AI.</strong><br> 
+                        Ứng dụng tính năng Magic Design của Canva AI để tự động tạo layout Infographic 5 bước, sau đó can thiệp thủ công để chỉnh sửa phông chữ và icon.<span class="hide-cite">[cite: 26]</span>
+                        <img src="assets/img_bai5_3.jpg" alt="Thiết kế Canva AI" class="img-preview">
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PHẦN III: PHÂN TÍCH & ĐẠO ĐỨC (KHÔNG DÙNG ẢNH, CHỈ DÙNG TEXT VÀ ICON) -->
+        <section class="luxury-box">
+            <h2><i class="fas fa-microchip"></i> II. Phân tích & Đánh giá chuyên sâu</h2>
+            
+            <div class="content-group">
+                <h3><i class="fas fa-balance-scale"></i> 1. Đánh giá ưu nhược điểm 3 công cụ AI</h3>
+                <p>Đánh giá ưu nhược điểm của 3 công cụ AI và phân tích các vấn đề đạo đức (tính chính xác, minh bạch quyền tác giả) trong quá trình sáng tạo.<span class="hide-cite">[cite: 26]</span></p>
+                <div class="grid-2col">
+                    <div class="text-card">
+                        <h4><i class="fas fa-comment-dots"></i> ChatGPT</h4>
+                        <p><strong>Điểm mạnh:</strong> Hệ thống hóa kiến thức tốt, định dạng văn bản rõ ràng.<span class="hide-cite">[cite: 26]</span><br>
+                        <strong>Hạn chế:</strong> Đôi khi gặp "ảo giác" (hallucination) tạo ra các hướng dẫn cài đặt không tồn tại trên hệ điều hành iOS mới.<span class="hide-cite">[cite: 26]</span></p>
+                    </div>
+                    <div class="text-card">
+                        <h4><i class="fas fa-image"></i> Google Gemini</h4>
+                        <p><strong>Điểm mạnh:</strong> Tốc độ render cực nhanh, thấu hiểu xuất sắc các phong cách nghệ thuật (3D isometric).<span class="hide-cite">[cite: 26]</span><br>
+                        <strong>Hạn chế:</strong> Hay lỗi khi kết xuất chữ viết, chi tiết linh kiện điện thoại bị lai tạp.<span class="hide-cite">[cite: 26]</span></p>
+                    </div>
+                    <div class="text-card">
+                        <h4><i class="fas fa-palette"></i> Canva Magic Design</h4>
+                        <p><strong>Điểm mạnh:</strong> Rút ngắn 80% thời gian dàn bố cục, chuyển người dùng thành Giám đốc nghệ thuật.<span class="hide-cite">[cite: 26]</span><br>
+                        <strong>Hạn chế:</strong> Căn chỉnh Tiếng Việt kém, thiết kế dễ rập khuôn.<span class="hide-cite">[cite: 26]</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-group" style="margin-top: 40px;">
+                <h3><i class="fas fa-shield-alt"></i> 2. Các vấn đề Đạo đức & Liêm chính</h3>
+                <ul class="detail-list" style="margin-top: 15px;">
+                    <li style="margin-bottom: 20px;"><strong>Tính chính xác:</strong> Cần kiểm chứng (Fact-check) liên tục để tránh rủi ro người dùng làm theo hướng dẫn sai lệch dẫn đến mất trắng dữ liệu.<span class="hide-cite">[cite: 26]</span></li>
+                    <li style="margin-bottom: 20px;"><strong>Quyền tác giả:</strong> Luôn minh bạch về việc ấn phẩm có sự tham gia của AI, không nhận vơ kỹ năng thiết kế là của cá nhân.<span class="hide-cite">[cite: 26]</span></li>
+                    <li style="margin-bottom: 0;"><strong>Tránh lười biếng tư duy:</strong> Không được phụ thuộc 100% vào thuật toán, tránh đánh mất khả năng tự tổng hợp và phân tích thực tế.<span class="hide-cite">[cite: 26]</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- PHẦN IV: PDF BẢN GỐC -->
+        <section class="luxury-box" style="padding: 30px;">
+            <h2 style="padding-left: 20px;"><i class="fas fa-file-pdf"></i> III. Bản xem trước Báo cáo</h2>
+            <iframe class="pdf-container" src="assets/bai5.pdf" type="application/pdf"></iframe>
+        </section>
+
+        <div class="btn-wrapper">
+            <a href="assets/bai5.pdf" class="btn-gold" target="_blank"><i class="fas fa-download"></i> Xem bản báo cáo đầy đủ</a>
+        </div>
+    </div>
+</body>
+</html>

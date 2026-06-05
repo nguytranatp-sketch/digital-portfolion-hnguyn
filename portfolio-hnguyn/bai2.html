@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 2 | Luxury Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --gold: #d4af37; --bg: #0a0a0a; --card: #151515; --text: #e0e0e0; }
+        body { background: var(--bg); color: var(--text); font-family: 'Lato', sans-serif; margin: 0; line-height: 1.8; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--gold); font-weight: normal; letter-spacing: 1px; }
+        nav { border-bottom: 1px solid rgba(212, 175, 55, 0.3); padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; background: rgba(10,10,10,0.95); position: sticky; top: 0; z-index: 1000; backdrop-filter: blur(10px); }
+        nav h1 { margin: 0; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px; }
+        nav a { color: var(--text); text-decoration: none; border: 1px solid var(--gold); padding: 10px 25px; transition: all 0.4s ease; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 2px; border-radius: 3px; }
+        nav a:hover { background: var(--gold); color: #000; box-shadow: 0 0 15px rgba(212, 175, 55, 0.6); transform: translateY(-2px); }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        .container { max-width: 900px; margin: 60px auto; padding: 0 20px; animation: fadeIn 1s ease-out; }
+        .luxury-box { background: var(--card); border: 1px solid rgba(212, 175, 55, 0.2); padding: 50px; margin-bottom: 50px; box-shadow: 0 15px 40px rgba(0,0,0,0.6); border-radius: 5px; position: relative; transition: 0.3s; }
+        .luxury-box:hover { border-color: rgba(212, 175, 55, 0.5); box-shadow: 0 20px 50px rgba(0,0,0,0.8); }
+        .luxury-box h2 { border-bottom: 1px solid rgba(212, 175, 55, 0.3); padding-bottom: 15px; margin-top: 0; text-transform: uppercase; font-size: 1.3rem; display: flex; align-items: center; gap: 10px; }
+        .content-group { margin-bottom: 35px; }
+        .content-group h3 { color: #fff; font-family: 'Lato', sans-serif; font-size: 1.1rem; margin-bottom: 15px; display: flex; align-items: center; gap: 8px; }
+        
+        /* Chỉnh lại khoảng cách danh sách khi không có ảnh */
+        ul.detail-list { padding-left: 0; list-style: none; }
+        ul.detail-list li { margin-bottom: 25px; padding-left: 35px; position: relative; transition: all 0.3s ease; text-align: justify; }
+        ul.detail-list li::before { content: '\f058'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: 0; color: var(--gold); font-size: 1.2rem; top: 4px; }
+        ul.detail-list li:hover { transform: translateX(8px); color: #fff; }
+        
+        .pdf-container { width: 100%; height: 800px; border: 1px solid var(--gold); border-radius: 5px; background: #222; box-shadow: inset 0 0 20px rgba(0,0,0,0.8); }
+        .btn-wrapper { text-align: center; margin-bottom: 60px; }
+        .btn-gold { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: var(--gold); border: 1px solid var(--gold); padding: 15px 40px; text-decoration: none; font-family: 'Playfair Display', serif; font-size: 1.2rem; transition: all 0.4s ease; letter-spacing: 2px; text-transform: uppercase; border-radius: 3px; }
+        .btn-gold:hover { background: var(--gold); color: #000; box-shadow: 0 0 25px rgba(212, 175, 55, 0.6); transform: translateY(-3px); }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1><i class="fas fa-search" style="margin-right: 10px;"></i> Bài 2: Đánh giá thông tin</h1>
+        <a href="index.html"><i class="fas fa-arrow-left"></i> Trở về Trang chủ</a>
+    </nav>
+    <div class="container">
+        <section class="luxury-box">
+            <h2><i class="fas fa-gem"></i> I. Tổng quan dự án</h2>
+            <div class="content-group">
+                <h3><i class="fas fa-bullseye"></i> 1. Mục tiêu bài tập</h3>
+                <p>Nghiên cứu ứng dụng Trí tuệ nhân tạo (Generative AI) trong tối ưu hóa nội dung tiếp thị số và cá nhân hóa trải nghiệm khách hàng trên nền tảng thương mại điện tử.</p>
+            </div>
+            <div class="content-group">
+                <h3><i class="fas fa-tasks"></i> 2. Chi tiết quá trình thực hiện</h3>
+                <ul class="detail-list">
+                    <li>
+                        <strong>Xác định chiến lược tìm kiếm:</strong> Thiết lập phạm vi nghiên cứu tập trung vào giai đoạn 5 năm trở lại đây (2020 - 2024) để đảm bảo tính cập nhật công nghệ. Sử dụng các từ khóa chuyên ngành cốt lõi như <em>"Generative AI in digital marketing"</em> hay <em>"E-commerce customer personalization"</em>.
+                    </li>
+                    <li>
+                        <strong>Khai thác đa dạng nguồn học thuật:</strong> Tiến hành tra cứu toàn diện trên 4 nhóm nguồn dữ liệu uy tín bao gồm: Cơ sở dữ liệu học thuật quốc tế (ScienceDirect, Emerald Insight, Google Scholar), Tạp chí khoa học chuyên ngành, Sách chuyên khảo và Nguồn mở có kiểm chứng từ các tổ chức hàng đầu (McKinsey, HubSpot).
+                    </li>
+                    <li>
+                        <strong>Lập ma trận phân tích:</strong> Sàng lọc và xây dựng bảng tổng hợp đánh giá ưu/nhược điểm của 11 tài liệu giá trị nhất. Điển hình như tài liệu của Davenport et al. (2020) với hơn 1500 lượt trích dẫn hay báo cáo phân tích ROI thực tế từ McKinsey (2023).
+                    </li>
+                    <li>
+                        <strong>Đánh giá độ tin cậy chuyên sâu:</strong> Hệ thống hóa độ tin cậy của các tài liệu dựa trên 4 tiêu chí khắt khe: (1) Uy tín tác giả và cơ quan xuất bản, (2) Tính khoa học của phương pháp nghiên cứu (kết hợp cả định lượng và định tính), (3) Tầm ảnh hưởng qua chỉ số trích dẫn, và (4) Độ trễ xuất bản để phù hợp với tốc độ đào thải của AI.
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="luxury-box" style="padding: 30px;">
+            <h2 style="padding-left: 20px;"><i class="fas fa-file-pdf"></i> II. Bản xem trước (Sản phẩm cuối)</h2>
+            <iframe class="pdf-container" src="assets/bai2.pdf" type="application/pdf"></iframe>
+        </section>
+
+        <div class="btn-wrapper">
+            <a href="assets/bai2.pdf" class="btn-gold" target="_blank"><i class="fas fa-download"></i> Xem bản báo cáo đầy đủ</a>
+        </div>
+    </div>
+</body>
+</html>

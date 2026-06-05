@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Hoàng Nguyên | Premium Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="luxury-bg"></div>
+    <div class="web-frame"></div>
+
+    <nav class="premium-nav">
+        <div class="logo"><i class="fas fa-crown"></i> THN<span>.</span></div>
+        <ul>
+            <li><button class="nav-btn active" onclick="showSection('home', this)"><i class="fas fa-user-tie"></i> Giới Thiệu</button></li>
+            <li><button class="nav-btn" onclick="showSection('projects', this)"><i class="fas fa-briefcase"></i> Dự Án</button></li>
+            <li><button class="nav-btn" onclick="showSection('conclusion', this)"><i class="fas fa-award"></i> Tổng Kết</button></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <!-- TRANG GIỚI THIỆU -->
+        <section id="home" class="glass-section active">
+            <div class="intro-layout">
+                <div class="intro-image-wrapper">
+                    <div class="gold-ring"></div>
+                    <img src="assets/avatar.jpg" alt="Trần Hoàng Nguyên" class="intro-img">
+                </div>
+                <div class="intro-content">
+                    <h1 class="gold-text"><i class="fas fa-gem" style="margin-right: 10px;"></i>Định vị bản thân</h1>
+                    <p>Tôi là <strong>Trần Hoàng Nguyên</strong> (MSSV: 25071113), sinh ngày 07/03/2007, hiện là sinh viên ngành Kinh doanh số tại Trường Quốc tế - Đại học Quốc gia Hà Nội (VNU-IS). Với niềm yêu thích công nghệ, kinh doanh và truyền thông số, tôi luôn mong muốn khám phá những xu hướng mới, phát triển tư duy sáng tạo và nâng cao khả năng thích nghi trong môi trường số hóa đang thay đổi từng ngày.</p>
+                </div>
+            </div>
+            <div class="two-col-layout">
+                <div class="content-box">
+                    <h2 class="gold-text"><i class="fas fa-bullseye"></i> Mục tiêu Portfolio</h2>
+                    <p>Không gian này được xây dựng nhằm lưu trữ, tổng hợp và giới thiệu những dự án, thành tích cũng như quá trình học tập của tôi trong lĩnh vực Kinh doanh số. Các nội dung tập trung vào marketing số, thương mại điện tử, phân tích dữ liệu, ứng dụng công nghệ vào hoạt động kinh doanh và phát triển kỹ năng làm việc chuyên nghiệp để sẵn sàng cho môi trường doanh nghiệp hiện đại.</p>
+                </div>
+                <div class="content-box">
+                    <h2 class="gold-text"><i class="fas fa-heart"></i> Sở thích & Cá tính</h2>
+                    <p>Tôi là người có phần hướng nội, thích sự yên tĩnh và thường dành thời gian để quan sát, suy nghĩ cũng như học hỏi những điều mới. Ngoài giờ học, tôi thường giải trí bằng cách chơi game, xem phim, theo dõi các sự kiện thể thao và tìm hiểu những nội dung thú vị trên Internet. Dù không quá nổi bật trong đám đông, tôi luôn đề cao sự chân thành, trách nhiệm và không ngừng hoàn thiện bản thân mỗi ngày.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRANG DỰ ÁN -->
+        <section id="projects" class="glass-section hidden">
+            <h1 class="section-title gold-text"><i class="fas fa-archive"></i> Kho Dự Án Học Tập</h1>
+            <div class="project-grid">
+                
+                <div class="project-card">
+                    <div class="img-container">
+                        <img src="assets/thumb1.jpg" alt="Bài 1" class="project-thumb">
+                    </div>
+                    <div class="project-info">
+                        <h3>Bài 1: Quản lý tệp & thư mục</h3>
+                        <p><strong>Tóm tắt:</strong> Thực hành thao tác Windows (Explorer, tạo/sao chép/di chuyển/xóa/phục hồi) để tối ưu cấu trúc dữ liệu.</p>
+                        <a href="bai1.html" class="gold-btn"><i class="fas fa-arrow-right"></i> Xem Chi Tiết</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="img-container">
+                        <img src="assets/thumb2.jpg" alt="Bài 2" class="project-thumb">
+                    </div>
+                    <div class="project-info">
+                        <h3>Bài 2: Đánh giá thông tin</h3>
+                        <p><strong>Tóm tắt:</strong> Nghiên cứu AI trong marketing, phân tích 11 tài liệu học thuật theo tiêu chí độ tin cậy và phương pháp nghiên cứu.</p>
+                        <a href="bai2.html" class="gold-btn"><i class="fas fa-arrow-right"></i> Xem Chi Tiết</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="img-container">
+                        <img src="assets/thumb3.jpg" alt="Bài 3" class="project-thumb">
+                    </div>
+                    <div class="project-info">
+                        <h3>Bài 3: Prompt Engineering</h3>
+                        <p><strong>Tóm tắt:</strong> Tối ưu hóa LLM qua các kỹ thuật P.A.C.E, Role-prompting và Chain-of-Thought cho các tác vụ học thuật.</p>
+                        <a href="bai3.html" class="gold-btn"><i class="fas fa-arrow-right"></i> Xem Chi Tiết</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="img-container">
+                        <img src="assets/thumb4.jpg" alt="Bài 4" class="project-thumb">
+                    </div>
+                    <div class="project-info">
+                        <h3>Bài 4: Cộng tác trực tuyến</h3>
+                        <p><strong>Tóm tắt:</strong> Vận hành hệ sinh thái cộng tác số (Trello, Drive, Docs, Zalo) và xử lý thách thức bảo mật/thông tin.</p>
+                        <a href="bai4.html" class="gold-btn"><i class="fas fa-arrow-right"></i> Xem Chi Tiết</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="img-container">
+                        <img src="assets/thumb5.jpg" alt="Bài 5" class="project-thumb">
+                    </div>
+                    <div class="project-info">
+                        <h3>Bài 5: Sáng tạo nội dung AI</h3>
+                        <p><strong>Tóm tắt:</strong> Ứng dụng ChatGPT, Gemini, Canva AI thiết kế Blog và Infographic "Giải cứu dung lượng iPhone".</p>
+                        <a href="bai5.html" class="gold-btn"><i class="fas fa-arrow-right"></i> Xem Chi Tiết</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="img-container">
+                        <img src="assets/thumb6.jpg" alt="Bài 6" class="project-thumb">
+                    </div>
+                    <div class="project-info">
+                        <h3>Bài 6: AI trách nhiệm</h3>
+                        <p><strong>Tóm tắt:</strong> Nghiên cứu chính sách, lập dàn ý tiểu luận Vĩ mô và xây dựng bộ nguyên tắc cá nhân ACT-PRO.</p>
+                        <a href="bai6.html" class="gold-btn"><i class="fas fa-arrow-right"></i> Xem Chi Tiết</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="img-container">
+                        <img src="assets/thumb7.jpg" alt="Bài 7" class="project-thumb">
+                    </div>
+                    <div class="project-info">
+                        <h3>Bài 7: Tự động hóa Zapier</h3>
+                        <p><strong>Tóm tắt:</strong> Xây dựng luồng Zap tự động kết nối Google Forms và Gmail để quản lý tuyển thành viên CLB.</p>
+                        <a href="bai7.html" class="gold-btn"><i class="fas fa-arrow-right"></i> Xem Chi Tiết</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TRANG TỔNG KẾT -->
+        <section id="conclusion" class="glass-section hidden">
+            <h1 class="section-title gold-text"><i class="fas fa-medal"></i> Tổng Kết & Đánh Giá Cá Nhân</h1>
+            
+            <div class="content-box" style="margin-bottom: 25px;">
+                <h2 class="gold-text" style="font-size: 1.4rem; margin-bottom: 10px;"><i class="fas fa-star"></i> 1. Trải nghiệm & Cảm nhận</h2>
+                <p>Việc xây dựng Digital Portfolio này không chỉ là một bài tập cuối kỳ, mà là một hành trình "thực chứng" những lý thuyết tôi đã học. Từ việc bỡ ngỡ với các công cụ mới, đến việc tự tay lập trình và thiết kế nên một không gian mang đậm dấu ấn cá nhân, tôi cảm nhận rõ sự chuyển biến trong tư duy của mình: từ một người sử dụng công nghệ thụ động sang một người có khả năng làm chủ, quản trị và thiết kế các giải pháp số. Quá trình này giúp tôi củng cố định hướng nghề nghiệp trong lĩnh vực Kinh doanh số.</p>
+            </div>
+
+            <div class="content-box" style="margin-bottom: 25px;">
+                <h2 class="gold-text" style="font-size: 1.4rem; margin-bottom: 10px;"><i class="fas fa-brain"></i> 2. Kiến thức & Kỹ năng cốt lõi đã học</h2>
+                <ul class="custom-list">
+                    <li><strong>Kỹ năng khai thác AI tạo sinh:</strong> Nắm vững kỹ thuật Prompt Engineering (Role-prompting, Chain-of-Thought) để điều hướng các LLM như ChatGPT, Gemini phục vụ việc nghiên cứu tài liệu và sáng tạo nội dung.</li>
+                    <li><strong>Tư duy tự động hóa (Automation):</strong> Hiểu và ứng dụng thành công Zapier để kết nối các nền tảng (Google Forms, Gmail), tối ưu hóa quy trình vận hành và tiết kiệm thời gian.</li>
+                    <li><strong>Quản trị dự án & Cộng tác số:</strong> Thành thạo việc sử dụng hệ sinh thái Agile (Trello, Google Workspace) để theo dõi tiến độ, phân quyền bảo mật và quản lý rủi ro khi làm việc nhóm trực tuyến.</li>
+                </ul>
+            </div>
+
+            <div class="two-col-layout">
+                <div class="content-box">
+                    <h2 class="gold-text" style="font-size: 1.4rem; margin-bottom: 10px;"><i class="fas fa-lightbulb"></i> 3. Điểm tâm đắc nhất</h2>
+                    <p>Điều khiến tôi tự hào nhất là việc hình thành được bộ nguyên tắc sử dụng AI cá nhân (ACT-PRO). Thay vì lạm dụng công cụ một cách máy móc, tôi đã học được cách sử dụng AI như một trợ lý đắc lực nhưng vẫn giữ nguyên vẹn sự minh bạch, bảo mật thông tin và tính nguyên bản (Original Writing) trong tư duy học thuật của mình.</p>
+                </div>
+                <div class="content-box">
+                    <h2 class="gold-text" style="font-size: 1.4rem; margin-bottom: 10px;"><i class="fas fa-mountain"></i> 4. Thách thức gặp phải</h2>
+                    <p>Thách thức lớn nhất trong toàn bộ dự án là việc phải đối mặt với hiện tượng ảo giác (Hallucination) của AI trong quá trình nghiên cứu dữ liệu, cũng như những lỗi kỹ thuật (bug code) khi tự tay xây dựng trang web này. Điều đó đòi hỏi tôi phải rèn luyện sự kiên nhẫn cực lớn để đối chiếu (fact-check) thông tin và học cách giải quyết vấn đề (problem-solving) một cách độc lập.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- THÔNG TIN LIÊN HỆ ĐÃ ĐƯỢC CẬP NHẬT VÀ LÀM ĐẸP -->
+    <footer class="persistent-footer">
+        <h3 class="gold-text" style="text-align: center; margin-bottom: 30px; font-size: 1.8rem; letter-spacing: 2px;">
+            <i class="fas fa-id-card" style="margin-right: 10px;"></i> THÔNG TIN LIÊN HỆ
+        </h3>
+        <div class="contact-grid">
+            <div class="contact-item">
+                <i class="fas fa-envelope gold-icon"></i>
+                <h4 style="color: var(--gold); margin-bottom: 5px; font-family: 'Playfair Display', serif;">Email</h4>
+                <p style="font-size: 1.1rem; font-weight: 600;">nguytranatp@gmail.com</p> 
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-phone-alt gold-icon"></i>
+                <h4 style="color: var(--gold); margin-bottom: 5px; font-family: 'Playfair Display', serif;">Điện Thoại</h4>
+                <p style="font-size: 1.1rem; font-weight: 600;">0965836379</p> 
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-university gold-icon"></i>
+                <h4 style="color: var(--gold); margin-bottom: 5px; font-family: 'Playfair Display', serif;">Học Vấn</h4>
+                <p style="font-size: 1.1rem; font-weight: 600;">Kinh doanh số - VNU-IS</p>
+            </div>
+        </div>
+        <p style="text-align: center; margin-top: 40px; font-size: 0.85rem; color: #888; letter-spacing: 2px; text-transform: uppercase;">
+            © 2026 TRẦN HOÀNG NGUYÊN. DESIGNED WITH EXCELLENCE.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

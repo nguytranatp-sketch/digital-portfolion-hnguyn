@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 4 | Luxury Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --gold: #d4af37; --bg: #0a0a0a; --card: #151515; --text: #e0e0e0; }
+        body { background: var(--bg); color: var(--text); font-family: 'Lato', sans-serif; margin: 0; line-height: 1.8; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; color: var(--gold); font-weight: normal; letter-spacing: 1px; }
+        nav { border-bottom: 1px solid rgba(212, 175, 55, 0.3); padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; background: rgba(10,10,10,0.95); position: sticky; top: 0; z-index: 1000; backdrop-filter: blur(10px); }
+        nav h1 { margin: 0; font-size: 1.5rem; text-transform: uppercase; letter-spacing: 2px; }
+        nav a { color: var(--text); text-decoration: none; border: 1px solid var(--gold); padding: 10px 25px; transition: all 0.4s ease; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 2px; border-radius: 3px; }
+        nav a:hover { background: var(--gold); color: #000; box-shadow: 0 0 15px rgba(212, 175, 55, 0.6); transform: translateY(-2px); }
+        .container { max-width: 900px; margin: 60px auto; padding: 0 20px; }
+        .luxury-box { background: var(--card); border: 1px solid rgba(212, 175, 55, 0.2); padding: 50px; margin-bottom: 50px; box-shadow: 0 15px 40px rgba(0,0,0,0.6); border-radius: 5px; }
+        .luxury-box h2 { border-bottom: 1px solid rgba(212, 175, 55, 0.3); padding-bottom: 15px; margin-top: 0; text-transform: uppercase; font-size: 1.3rem; display: flex; align-items: center; gap: 10px; }
+        .content-group { margin-bottom: 35px; }
+        .content-group h3 { color: #fff; font-family: 'Lato', sans-serif; font-size: 1.1rem; margin-bottom: 15px; display: flex; align-items: center; gap: 8px; }
+        ul.detail-list { padding-left: 0; list-style: none; }
+        ul.detail-list li { margin-bottom: 50px; padding-left: 35px; position: relative; }
+        ul.detail-list li::before { content: '\f058'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: 0; color: var(--gold); font-size: 1.2rem; top: 4px; }
+        .img-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-top: 15px; }
+        .img-preview { width: 100%; height: auto; border: 1px solid rgba(212, 175, 55, 0.3); border-radius: 5px; display: block; box-shadow: 0 5px 15px rgba(0,0,0,0.5); }
+        .pdf-container { width: 100%; height: 800px; border: 1px solid var(--gold); border-radius: 5px; background: #222; }
+        .btn-wrapper { text-align: center; margin-bottom: 60px; }
+        .btn-gold { display: inline-flex; align-items: center; gap: 10px; background: transparent; color: var(--gold); border: 1px solid var(--gold); padding: 15px 40px; text-decoration: none; font-family: 'Playfair Display', serif; font-size: 1.2rem; text-transform: uppercase; border-radius: 3px; }
+    </style>
+</head>
+<body>
+    <nav>
+        <h1><i class="fas fa-network-wired" style="margin-right: 10px;"></i> Bài 4: Cộng tác trực tuyến</h1>
+        <a href="index.html"><i class="fas fa-arrow-left"></i> Trở về Trang chủ</a>
+    </nav>
+    <div class="container">
+        <section class="luxury-box">
+            <h2><i class="fas fa-gem"></i> I. Thiết lập hệ sinh thái công cụ</h2>
+            <ul class="detail-list">
+                <li>
+                    <strong>Trello (Quản lý dự án):</strong> Áp dụng phương pháp Agile với các cột Backlog, Sprint, Doing, Quality Control, Done. Sử dụng Custom Fields và Automation (Butler) để quản lý ngân sách và duyệt công việc.
+                    <div class="img-grid">
+                        <img src="assets/img_bai4_1.jpg" alt="Bảng Trello Agile" class="img-preview">
+                        <img src="assets/img_bai4_2.jpg" alt="Checklist Automation" class="img-preview">
+                    </div>
+                </li>
+                <li>
+                    <strong>Google Docs (Soạn thảo):</strong> Khởi tạo tài liệu dự án, tận dụng Dropdown Chips để phân loại trạng thái chương (Draft/Reviewing/Final) và tính năng Compare Documents để kiểm soát sự thay đổi.
+                    <div class="img-grid">
+                        <img src="assets/img_bai4_3.jpg" alt="Google Docs" class="img-preview">
+                        <img src="assets/img_bai4_4.jpg" alt="Lịch sử phiên bản" class="img-preview">
+                    </div>
+                </li>
+                <li>
+                    <strong>Google Drive (Lưu trữ):</strong> Xây dựng cấu trúc thư mục 3 cấp chuyên nghiệp, áp dụng mô hình phân quyền "Need-to-know basis" và cài đặt ngăn chặn tải xuống/sao chép đối với các tài liệu tài chính nhạy cảm.
+                    <div class="img-grid">
+                        <img src="assets/img_bai4_5.jpg" alt="Cấu trúc thư mục Drive" class="img-preview">
+                        <img src="assets/img_bai4_6.jpg" alt="Phân quyền bảo mật" class="img-preview">
+                    </div>
+                </li>
+                <li>
+                    <strong>Zalo (Giao tiếp nhóm):</strong> Sử dụng "Ghi chú nhóm" để biên bản họp nhanh và Zalo To-do để chuyển đổi tin nhắn thành nhiệm vụ có thời hạn, giảm thiểu việc bỏ sót thông tin.
+                    <div class="img-grid">
+                        <img src="assets/img_bai4_7.jpg" alt="Group Zalo" class="img-preview" style="grid-column: span 2;">
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+        <section class="luxury-box" style="padding: 30px;">
+            <h2><i class="fas fa-file-pdf"></i> II. Bản xem trước báo cáo</h2>
+            <iframe class="pdf-container" src="assets/bai4.pdf" type="application/pdf"></iframe>
+        </section>
+
+        <div class="btn-wrapper">
+            <a href="assets/bai4.pdf" class="btn-gold" target="_blank"><i class="fas fa-download"></i> Xem bản báo cáo đầy đủ</a>
+        </div>
+    </div>
+</body>
+</html>
